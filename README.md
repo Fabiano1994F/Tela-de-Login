@@ -1,52 +1,38 @@
-# 🔐 Sistema de Autenticação Full Stack (JWT + Node.js)
+# 🔐 Tela de Login Moderna
 
-Este é um projeto de sistema de login completo, desenvolvido para demonstrar habilidades em integração entre Frontend e Backend, segurança de dados e experiência do usuário (UX).
-
-## 🚀 Funcionalidades
-
-* **Cadastro de Usuários**: Interface para criação de novas contas.
-* **Autenticação Segura**: Login com validação de credenciais no servidor.
-* **Hashing de Senhas**: Utilização da biblioteca `bcryptjs` para nunca salvar senhas em texto puro no banco de dados.
-* **Tokens JWT (JSON Web Tokens)**: Geração de tokens para manter a sessão do usuário segura e persistente.
-* **Feedback em Tempo Real**: Mensagens de erro/sucesso dinâmicas e animação de carregamento (spinner) no botão.
-* **Área Protegida**: Dashboard acessível apenas para usuários autenticados via conferência de token no `localStorage`.
-* **UX Moderna**: Funcionalidade de "mostrar/esconder" senha e design responsivo.
-
-## 🛠️ Tecnologias Utilizadas
-
-### Frontend:
-* HTML5 & CSS3 (Custom Properties e Animações)
-* JavaScript (ES6+, Fetch API, LocalStorage)
-
-### Backend:
-* Node.js
-* Express.js (Framework web)
-* Bcryptjs (Segurança/Criptografia)
-* jsonwebtoken (Autenticação JWT)
-* CORS (Configuração de segurança para requisições)
-
-## 📦 Como rodar o projeto
-
-1.  **Clone o repositório**:
-    ```bash
-    git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
-    ```
-
-2.  **Configure o Backend**:
-    ```bash
-    cd server
-    npm install
-    node server.js
-    ```
-
-3.  **Acesse o Frontend**:
-    * Basta abrir o arquivo `index.html` na pasta `client` usando o navegador ou uma extensão como o *Live Server* do VS Code.
-
-## 🛡️ Conceitos de Segurança Implementados
-
-* **Prevenção de Injeção**: Validação de dados no lado do servidor.
-* **Proteção de Rotas**: O Dashboard verifica a presença do token antes de liberar o conteúdo.
-* **Criptografia**: Mesmo que o banco de dados fosse exposto, as senhas estão protegidas por algoritmos de hash.
+Este é um projeto de uma interface de login responsiva e estilizada, desenvolvida com o objetivo de praticar conceitos avançados de CSS3, como Flexbox, posicionamento e design focado em experiência do usuário.
 
 ---
-Desenvolvido por [Seu Nome] - [Seu LinkedIn](https://linkedin.com/in/seu-perfil)
+
+## 🚀 Tecnologias Utilizadas
+
+O projeto foi construído utilizando as seguintes tecnologias:
+
+* **HTML5**: Estrutura semântica do projeto.
+* **CSS3**: Estilização, fontes customizadas e layout.
+* **Google Fonts**: Utilização de tipografia moderna.
+
+## 📱 Visual do Projeto
+
+*(Dica: Adicione aqui um print da tela ou um GIF do projeto funcionando!)*
+
+
+
+---
+
+## 🛠️ Funcionalidades
+
+* [x] Layout totalmente responsivo (se adapta a diferentes telas).
+* [x] Campos de entrada (inputs) com estilização customizada.
+* [x] Botões com efeitos de hover.
+* [x] Estrutura pronta para integração com backend.
+
+---
+
+## 🔧 Como rodar o projeto
+
+Não é necessário instalar nenhuma dependência técnica. Basta seguir os passos:
+
+1. Clone este repositório:
+   ```bash
+   git clone [https://github.com/Fabiano1994F/Tela-de-Login.git](https://github.com/Fabiano1994F/Tela-de-Login.git)
